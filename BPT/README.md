@@ -1,5 +1,11 @@
 # Guide for using nano text-editor
 
+Initialize any prerequisites if mentioned in the question before solving the question.
+
+```
+synchro init
+```
+
 1. Create and open `script.sh` in Nano
 
 ```
@@ -16,14 +22,20 @@ This creates and opens `script.sh` in nano text-editor
 - Press `Enter` to confirm the filename
 - Press `Ctrl + X` to exit Nano
 
-4. If `synchro eval` fails / Solution is not accepted by the VM
+4. Submit the Solution
+
+```
+synchro eval
+```
+
+## If `synchro eval` fails / Solution is not accepted by the VM
 
 Run:
 
 ```
 chmod +x script.sh
 ```
-Then run evaluation again using
+Run evaluation again:
 
 ```
 synchro eval
