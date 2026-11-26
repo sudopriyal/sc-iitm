@@ -1,0 +1,13 @@
+test2.txt
+level1/
+test/
+hardlink.txt
+test3.txt
+test.py
+file1.txt
+file2.txt
+file3.txt
+test2/
+parent/
+hardlink1.txt
+shortcut.txt
